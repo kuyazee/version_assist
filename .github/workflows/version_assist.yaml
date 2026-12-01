@@ -39,7 +39,10 @@ jobs:
           expected="$(sed -n 's/^version: *//p' pubspec.yaml)"
           cd "$RUNNER_TEMP"
           cli=(dart pub global run version_assist:version_assist)
-          [[ "$("${cli[@]}" --version)" = "$expected" ]]
+          # Pub can print dependency messages before the CLI version.
+          version_output="$("${cli[@]}" --version)"
+          printf '%s\n' "$version_output"
+          [[ "$(tail -n 1 <<< "$version_output")" = "$expected" ]]
           printf 'version: 1.2.3\n' > pubspec.yaml
           "${cli[@]}" bump --patch --dry-run
           grep -Fx 'version: 1.2.3' pubspec.yaml
