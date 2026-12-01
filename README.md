@@ -1,29 +1,32 @@
 # version_assist
 
-Update the version in a Dart or Flutter project's `pubspec.yaml` from the command line.
+Bump versions and build numbers in a Dart or Flutter `pubspec.yaml` from the terminal.
 
 [![pub.dev][pub_version_badge]](https://pub.dev/packages/version_assist)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 ## Quick start
 
-In a project with a `version:` in its `pubspec.yaml`, install the CLI and preview the next patch:
+Install the CLI. In a project with a `version:` in its `pubspec.yaml`, preview either change:
 
 ```sh
 dart pub global activate version_assist
 dart pub global run version_assist:version_assist bump --patch --dry-run
+dart pub global run version_assist:version_assist bump --add-build-number --dry-run
 ```
 
-For a project at `1.2.3`, the preview shows `1.2.4` and leaves the file alone.
-Remove `--dry-run` to write the new version. If your [pub cache's bin directory](https://dart.dev/tools/pub/cmd/pub-global#running-a-script-from-your-path)
-is on your PATH, you can use the shorter `version_assist` command below.
+From `1.2.3`, a patch gives `1.2.4`. Adding a build number gives `1.2.3+1`.
+Remove `--dry-run` to write the change.
 
-## Usage
+If your [pub cache's bin directory](https://dart.dev/tools/pub/cmd/pub-global#running-a-script-from-your-path)
+is on your PATH, run `version_assist` directly as shown below.
+
+## Other commands
 
 | Command | Result |
 | --- | --- |
 | `version_assist bump --minor` | Change `1.2.3` to `1.3.0`. Use `--major` or `--patch` for the other increments. |
-| `version_assist bump --add-build-number` | Change `1.2.3` to `1.2.3+1`. An existing numeric build increases by one. |
+| `version_assist bump --add-build-number` | Increase an existing numeric build number by one, or start at `+1`. |
 | `version_assist bump --date-based-build-number` | Use today's date and a daily counter for the build number. |
 | `version_assist bump --no-build-number` | Drop the build suffix. |
 | `version_assist set --version 2.0.0+7` | Write that exact version. |
@@ -75,4 +78,4 @@ See the [testing guide](doc/testing.md) for coverage and the [release guide](doc
 
 [MIT](LICENSE)
 
-[pub_version_badge]: https://img.shields.io/badge/pub-v1.4.0-blue
+[pub_version_badge]: https://img.shields.io/badge/pub-v1.4.1-blue

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Show how to preview a patch bump and a build-number bump in the README.
+
 ## 1.4.0
 
 - Add `bump --date-based-version` for app versions such as `25.05.10`. Combine it with `--date-based-build-number` for `25.05.10+25051000`. The daily counter stops at 99.

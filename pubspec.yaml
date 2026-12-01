@@ -1,6 +1,6 @@
 name: version_assist
 description: A CLI for bumping Dart and Flutter package versions, setting build numbers, updating README badges and creating Git tags.
-version: 1.4.0
+version: 1.4.1
 repository: https://github.com/kuyazee/version_assist
 issue_tracker: https://github.com/kuyazee/version_assist/issues
 platforms:
