@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.2
+
+- Allow `cli_completion` 0.7. Dart 3.5 projects still resolve an older version.
+
 ## 1.4.1
 
 - Show how to preview a patch bump and a build-number bump in the README.
