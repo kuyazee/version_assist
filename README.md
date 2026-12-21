@@ -78,4 +78,4 @@ See the [testing guide](doc/testing.md) for coverage and the [release guide](doc
 
 [MIT](LICENSE)
 
-[pub_version_badge]: https://img.shields.io/badge/pub-v1.4.1-blue
+[pub_version_badge]: https://img.shields.io/badge/pub-v1.4.2-blue
